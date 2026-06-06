@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.koko.mymalldemo1.mapper.EsProductMapper">
+    <select id="getAllEsProductList" resultType="org.koko.mymalldemo1.model.EsProduct">
+        SELECT id, name, product_sn AS productSn, sub_title AS subTitle, description,
+        category_name AS categoryName, brand_name AS brandName, price, stock, pic,
+        sale, status, create_time AS createTime
+        FROM pms_product
+        WHERE status = '1'
+    </select>
+</mapper>
